@@ -1,0 +1,10 @@
+Library/
+Temp/
+obj/
+Build/
+Logs/
+*.user
+*.unityproj
+*.sln
+*.suo
+*.userprefs
